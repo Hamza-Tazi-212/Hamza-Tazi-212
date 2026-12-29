@@ -1,16 +1,21 @@
-## Hi there 👋
+![Hamza Tazi — Software Engineering Student at EST Fès, Morocco](./fes.svg)
 
-<!--
-**Hamza-Tazi-212/Hamza-Tazi-212** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🟢 **Open to a two-month final-year internship**
 
-Here are some ideas to get you started:
+I build web and mobile apps with Laravel and Flutter. In my hometown of Fez, I worked with a team to turn local history into a multilingual guide for visitors.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+| Project | What you can do | Built with |
+| :--- | :--- | :--- |
+| **OnceHere** | Explore monuments in four languages, listen to audio guides and save favorite places. | Flutter · Laravel |
+| **[ESThèque](https://github.com/Hamza-Tazi-212/ESTheque)** | Check out a library book by scanning the QR codes on a student card and the book. | Laravel · MySQL |
+| **Stock Management** | Track supply requests from submission through manager approval and stock validation. | Laravel · Docker |
+
+## Tech stack
+
+![PHP, Laravel, Java, Flutter, MySQL, Docker, Git and JavaScript](https://skillicons.dev/icons?i=php,laravel,java,flutter,mysql,docker,git,js&perline=8)
+
+## GitHub activity
+
+[![Recent public contributions](https://github-readme-activity-graph.vercel.app/graph?username=Hamza-Tazi-212&bg_color=0d1117&color=58a6ff&line=a371f7&point=3fb950&hide_border=true&hide_title=true)](https://github.com/Hamza-Tazi-212?tab=overview)
