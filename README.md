@@ -21,3 +21,5 @@ I build web and mobile apps with Laravel and Flutter. In my hometown of Fez, I w
 ## GitHub activity
 
 [![Recent public contributions](https://github-readme-activity-graph.vercel.app/graph?username=Hamza-Tazi-212&bg_color=0d1117&color=58a6ff&line=a371f7&point=3fb950&hide_border=true&hide_title=true)](https://github.com/Hamza-Tazi-212?tab=overview)
+
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hamza-tazi-579b0735b/)
