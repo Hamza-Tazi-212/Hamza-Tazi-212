@@ -16,6 +16,8 @@ I build web and mobile apps with Laravel and Flutter. In my hometown of Fez, I w
 
 ![PHP, Laravel, Java, Flutter, MySQL, Docker, Git and JavaScript](https://skillicons.dev/icons?i=php,laravel,java,flutter,mysql,docker,git,js&perline=8)
 
+![](./snake.svg)
+
 ## GitHub activity
 
 [![Recent public contributions](https://github-readme-activity-graph.vercel.app/graph?username=Hamza-Tazi-212&bg_color=0d1117&color=58a6ff&line=a371f7&point=3fb950&hide_border=true&hide_title=true)](https://github.com/Hamza-Tazi-212?tab=overview)
